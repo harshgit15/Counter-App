@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    font-family: "Poppins",sans-serif;
+}
+
+body{
+    width: 100%;
+    height: 100vh;
+    background-color: #eee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.container{
+    width: 90%;
+    /* height:20rem; */
+    background-color: #fff;
+    box-shadow: 0px 0px 10px 1px;
+    border-radius: .5rem;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+   padding:.6rem 0;
+
+}
+h1{
+    font-size: clamp(26px,3vw,34px);
+    margin-bottom: 1rem;
+    text-shadow: 0px 0px 5px rgba(0,0,0,.2);
+}
+
+ 
+
+.count h2{
+    font-size: clamp(30px,3vw,36px);
+     margin-bottom: 2rem;
+     background-color: #eee;
+     padding: .8rem 1.7rem;
+     border-radius: .5rem;
+
+}
+
+.buttons{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap:1rem;
+    padding: .5rem;
+}
+
+button{
+    min-width: 30%;
+    padding: .8rem;
+    font-size: clamp(14px,1.3vw,14rem);
+    border-radius: .5rem;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-shadow: 0px 0px 1px rgba(0,0,0,.9);
+    transition: background-color 0.2s linear;
+
+}
+
+#dec:hover,
+#reset:hover,
+#inc:hover{
+    background:#000;
+}
+
+#dec{
+    background-color: red;
+    font-weight: 500;
+    color:#fff;
+
+}
+
+#reset{
+    background-color: gray;
+    color:#fff;
+    font-weight: 500;
+
+}
+
+#inc{
+    background-color: blue;
+    color:#fff;
+    font-weight: 500;
+}
+
+
+@media (min-width:500px) {
+   .container{
+    width: 75%;
+   } 
+
+   h1{
+    margin-bottom: 1.2rem;
+   }
+}
+
+@media (min-width:650px) {
+   .container{
+    width: 60%;
+   } 
+
+    h1{
+    margin-bottom: 1.4rem;
+   }
+   
+}
+
+
+
+@media (min-width:768px) {
+   .container{
+    width: 40%;
+   } 
+
+    h1{
+    margin-bottom: 1.6rem;
+   }
+}
+
+@media (min-width:992px) {
+   .container{
+    width: 35%;
+   } 
+
+    h1{
+    margin-bottom: 1.9rem;
+   }
+   
+}
